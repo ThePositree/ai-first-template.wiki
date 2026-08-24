@@ -75,8 +75,6 @@ The agent should build relationship links after it creates or finds the relevant
 
 Every exported GitHub entity should include:
 
-- a hidden stable marker, for example `<!-- ai-first-export:backlog:p1:task-slug -->`;
-- a source pointer, for example `Source: project memory/BACKLOG.md`;
 - a relationship block generated only for GitHub;
 - labels that encode kind, priority, and sync status.
 
@@ -99,7 +97,6 @@ Suggested relationship block in GitHub entity bodies:
 ```markdown
 ## AI-first Links
 
-- Source memory: `project memory/BACKLOG.md`
 - Related memory: #12
 - Related decision: #18
 - Parent project item: AI-first Project / Backlog
@@ -110,7 +107,6 @@ Preprocessing rules:
 
 - Convert local `AI-first memory workspace/...` links and path mentions into GitHub-friendly links where possible.
 - If a source file has a GitHub mirror entity, link to that issue, wiki page, discussion, or project item instead of leaving a raw local path.
-- Keep the raw local path as a small source pointer for traceability.
 - Never write GitHub-only links back into local the installed memory workspace files unless ongoing sync explicitly says GitHub is the source of truth.
 - Preserve idea boundaries: links from ideas to backlog/issues must not imply owner approval.
 
@@ -150,7 +146,7 @@ When the owner chooses Wiki and Wiki is enabled, mirror long-form memory into Wi
 - ADRs -> `AI-first Decisions / ADR-xxxx`
 - post-mortems -> `AI-first Post-mortems / <name>`
 
-Wiki pages should include a source pointer and relationship block, but local the installed memory workspace files should not be rewritten with Wiki links unless sync policy later requires it.
+Wiki pages should include GitHub-native relationship links. Repository-local memory files should not be rewritten with Wiki links unless sync policy later requires it.
 
 If Wiki is disabled and the owner selected Wiki or long-form memory, ask whether the owner wants Wiki enabled. If the agent cannot enable Wiki, explain the required owner-side action and wait for the owner or choose a fallback only after approval.
 
