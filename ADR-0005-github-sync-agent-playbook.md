@@ -8,7 +8,7 @@ Supersedes: ADR-0003 and ADR-0004.
 
 ## Context
 
-The first GitHub export implementation added a source-repository helper that could build and apply a GitHub export plan. In practice this encouraged an agent to treat an old `project memory/github-sync.md` policy and a helper command as permission to write to GitHub without a fresh owner briefing.
+The first GitHub export implementation added a source-repository helper that could build and apply a GitHub export plan. In practice this encouraged an agent to treat an old `Migration Record` policy and a helper command as permission to write to GitHub without a fresh owner briefing.
 
 AI-first is installed into arbitrary repositories as local memory and agent instructions. Installed projects do not receive source-repository npm scripts, and AI-first cannot predict every repository's GitHub setup, permissions, preferred surfaces, or relationship model.
 
@@ -16,7 +16,7 @@ AI-first is installed into arbitrary repositories as local memory and agent inst
 
 GitHub sync/export is an agent playbook, not a prepared exporter script.
 
-AI-first instructions require a fresh owner briefing before each GitHub export/sync request unless the owner explicitly says to reuse an existing recorded policy. The agent records approved policy in `project memory/github-sync.md`, but that file is not permission to run future GitHub writes.
+AI-first instructions require a fresh owner briefing before each GitHub export/sync request unless the owner explicitly says to reuse an existing recorded policy. The agent records approved policy in `Migration Record`, but that file is not permission to run future GitHub writes.
 
 Before writing to GitHub, the agent must show the planned entities and get explicit apply confirmation. The agent chooses the appropriate implementation mechanism for the repository: GitHub CLI, MCP tools, API calls, temporary scripts, or manual CLI steps.
 
@@ -38,8 +38,8 @@ The project no longer maintains a GitHub exporter helper or source tests for it.
 
 ## References
 
-- `project memory/specs/github-memory-export.md`
-- `project memory/github-sync.md`
+- `github-memory-export`
+- `Migration Record`
 
 ---
 

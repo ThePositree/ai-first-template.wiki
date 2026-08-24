@@ -32,8 +32,8 @@ The first version may create more issues than a richer GitHub Projects or Discus
 
 ## References
 
-- `project memory/specs/github-memory-export.md`
-- `project memory/IDEAS.md`
+- `github-memory-export`
+- `Ideas`
 
 ---
 

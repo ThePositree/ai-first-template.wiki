@@ -12,9 +12,9 @@ The owner should not need to learn a skill, hook, CLI, command, or prepared AI-f
 
 Use GitHub Issues as the portable baseline because Issues are widely available and work with the GitHub CLI.
 
-- `project memory/IN_PROGRESS.md` sections become open issues labeled `ai-first` and `ai-first:active`.
-- `project memory/BACKLOG.md` sections become open issues labeled `ai-first` and `ai-first:backlog`.
-- `project memory/IDEAS.md` sections become open issues labeled `ai-first` and `ai-first:idea`, with clear text that ideas are not approved work.
+- `GitHub Issues` sections become open issues labeled `ai-first` and `ai-first:active`.
+- `GitHub Issues` sections become open issues labeled `ai-first` and `ai-first:backlog`.
+- `Ideas` sections become open issues labeled `ai-first` and `ai-first:idea`, with clear text that ideas are not approved work.
 - Priorities `P0`, `P1`, and `P2` become labels `priority:P0`, `priority:P1`, and `priority:P2`.
 - Long-form memory such as project, vision, requirements, architecture, decisions, post-mortems, and changelog summaries should use Wiki when the owner selects Wiki and Wiki is enabled. If Wiki is disabled or not selected, the agent must ask before using an issue summary fallback.
 
@@ -53,7 +53,7 @@ The briefing should cover these topics:
 The agent should persist the briefing result after owner approval. Suggested local record:
 
 ```text
-project memory/github-sync.md
+Migration Record
 ```
 
 For one-time export, record the selected export profile, date, GitHub repository, selected surfaces, label policy, relationship policy, and the fact that sync is disabled. For ongoing sync, also record source-of-truth and conflict policy. This file is a sync/export policy record, not GitHub-only decoration inside normal task files, and not permission to run future GitHub writes without asking.
@@ -113,7 +113,7 @@ Preprocessing rules:
 Relationship registry:
 
 - For one-time export, the registry can live only inside hidden GitHub markers and generated relationship blocks.
-- For ongoing sync, the agent should maintain a local mapping file only after owner approval, for example `project memory/github-sync.md` or a future manifest field.
+- For ongoing sync, the agent should maintain a local mapping file only after owner approval, for example `Migration Record` or a future manifest field.
 - New local entities created after sync approval must either reuse an existing GitHub entity by marker or create a new GitHub entity and update the relationship graph.
 - When conflicts appear, ask before choosing the installed memory workspace or GitHub as winner unless the owner selected a source-of-truth policy in the briefing.
 
@@ -170,7 +170,7 @@ When the owner asks to export AI-first memory to GitHub, the agent should:
 2. Run a fresh briefing that covers the topics above and lets the owner provide custom answers, unless the owner explicitly says to reuse an existing recorded policy.
 3. Confirm selected GitHub surfaces are enabled and the agent has the needed permissions.
 4. For each selected-but-disabled surface, ask whether the owner wants it enabled; if the agent cannot enable it, explain the exact owner action required and wait or fall back only after approval.
-5. Record the owner-approved briefing result in `project memory/github-sync.md`.
+5. Record the owner-approved briefing result in `Migration Record`.
 6. Show a plan of labels and GitHub entities to create/update/link, then wait for explicit apply confirmation.
 7. Create or update the selected GitHub entities using stable hidden markers.
 8. After entities exist, update GitHub bodies with GitHub-native relationship links between issues, discussions, wiki pages, projects, and source the installed memory workspace paths.
@@ -196,7 +196,7 @@ Until the owner approves ongoing sync, GitHub is a projection of the installed m
 - A recorded policy does not authorize future GitHub writes without a fresh briefing or explicit owner instruction to reuse it.
 - Agent asks about selected-but-disabled GitHub surfaces and explains owner-side setup when needed.
 - Agent shows a plan and waits for explicit apply confirmation before writing to GitHub.
-- The approved briefing result is recorded in `project memory/github-sync.md`.
+- The approved briefing result is recorded in `Migration Record`.
 - GitHub export bodies contain generated relationship blocks that make the installed memory workspace links navigable in GitHub.
 - Local the installed memory workspace files stay clean unless ongoing sync is approved with an explicit policy.
 

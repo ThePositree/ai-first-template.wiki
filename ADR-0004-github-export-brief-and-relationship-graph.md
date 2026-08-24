@@ -18,7 +18,7 @@ AI-first instructions should describe briefing topics, not dictate one fixed que
 
 The briefing should cover surfaces, entity placement, scope, labels, Projects, Wiki, Discussions, relationship detail, existing GitHub data, sync mode, source of truth, conflict handling, approval semantics, visibility/noise, and dry-run preference.
 
-Approved briefing results should be recorded in `project memory/github-sync.md`. For one-time export, this records the selected export policy and `sync: disabled`. For ongoing sync, it also records source-of-truth, conflict, and relationship mapping policy.
+Approved briefing results should be recorded in `Migration Record`. For one-time export, this records the selected export policy and `sync: disabled`. For ongoing sync, it also records source-of-truth, conflict, and relationship mapping policy.
 
 GitHub export must generate GitHub-only relationship blocks and stable hidden markers in exported entities. Local the installed memory workspace Markdown remains clean and is not rewritten with GitHub-only relationship links unless the owner explicitly approves an ongoing sync policy that makes GitHub a source of truth.
 
@@ -38,7 +38,7 @@ Ongoing sync becomes a separate explicit mode instead of a side effect of export
 
 ## References
 
-- `project memory/specs/github-memory-export.md`
+- `github-memory-export`
 - GitHub docs: Projects support views, fields, charts, templates, status updates, and automation.
 - GitHub docs: Wiki is for long-form repository documentation.
 - GitHub docs: Discussions use categories and formats for organized conversations.

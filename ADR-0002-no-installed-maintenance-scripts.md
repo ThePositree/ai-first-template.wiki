@@ -4,7 +4,7 @@ Status: accepted
 
 Date: 2026-08-12
 
-Supersedes: `project memory/decisions/ADR-0001-repository-local-js-scripts.md`
+Supersedes: `ADR-0001-repository-local-js-scripts`
 
 ## Context
 

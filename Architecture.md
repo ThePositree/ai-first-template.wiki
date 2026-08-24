@@ -47,14 +47,14 @@ GitHub export:
 - agents choose appropriate GitHub tooling per repository, such as `gh`, GitHub MCP tools, API calls, temporary scripts, or manual CLI steps;
 - GitHub Issues are the portable baseline for active/backlog work; Projects, Wiki, and Discussions are optional selected surfaces;
 - if a selected surface is disabled or inaccessible, the agent asks whether to enable it, explains exact owner-side setup when needed, and waits or falls back only after approval;
-- approved GitHub export/sync briefing results are recorded in `project memory/github-sync.md`, including selected surfaces, label policy, relationship policy, sync mode, source-of-truth policy, and conflict policy;
+- approved GitHub export/sync briefing results are recorded in `Migration Record`, including selected surfaces, label policy, relationship policy, sync mode, source-of-truth policy, and conflict policy;
 - `github-sync.md` is not permission to run future GitHub writes; agents show the planned entities and get explicit apply confirmation before writing;
 - local the installed memory workspace files must remain free of GitHub-only relationship markup unless the owner explicitly approves ongoing sync with GitHub as source of truth;
 - the project memory remains source of truth until the owner explicitly approves ongoing sync.
 
 When project behavior changes, agents must decide whether each surface needs the same update. Source-only behavior does not automatically belong in the installable envelope, and installed-repository behavior should not be documented only in source memory.
 
-Progressive memory graph design is tracked in `project memory/specs/progressive-memory-graph.md`. The current runtime recovery model remains flat Markdown reading until that design is explicitly implemented.
+Progressive memory graph design is tracked in `progressive-memory-graph`. The current runtime recovery model remains flat Markdown reading until that design is explicitly implemented.
 
 ---
 
