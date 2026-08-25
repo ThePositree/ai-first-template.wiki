@@ -56,7 +56,7 @@ When moving or deleting a memory file:
 1. Keep the current flat read-order as the default.
 2. Introduce optional domain memories only for areas that are too large for the root context files.
 3. Update `AI-first memory workspace/README.md` to distinguish required hot-read files from task-specific domain memories.
-4. Add installer and envelope templates only after the convention proves useful in this source repository.
+4. Add installer and envelope templates when the convention is ready for installed repositories.
 
 ## Non-Goals
 

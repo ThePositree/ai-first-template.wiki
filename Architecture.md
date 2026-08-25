@@ -34,7 +34,7 @@ Installed target repositories do not depend on pnpm, Node.js, `npx`, `node_modul
 
 Memory surfaces:
 
-- source project Markdown describes the `ai-first` OSS project itself;
+- source project Markdown describes the `ai-first` OSS project itself through maintainer-facing docs such as root `PRODUCT.md`, root `AGENTS.md`, README, site docs, GitHub Wiki, Discussions, Issues, and release notes. It does not mean a root `.ai-first` directory in this source repository;
 - installable envelope Markdown lives under `envelope/files` and is installed into user repositories;
 - public-facing documentation lives in `README.md`, `site`, changelog, release notes, Issues, Discussions, and Wiki.
 
