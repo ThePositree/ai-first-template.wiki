@@ -1,10 +1,12 @@
 # Product Context
 
-`ai-first` is a small local memory and maintenance workspace for AI-assisted repositories.
+`ai-first` is a Markdown-first project memory layer for AI-assisted repositories.
 
-The owner keeps working with agents normally. `ai-first` helps by giving agents durable project context, active work, backlog, ideas, changelog history, and project history that survive fresh chats.
+It helps agents recover project context, task state, decisions, and workflow guidance across fresh chats without requiring owners to repeat the same background.
 
-the project memory is the project memory source of truth.
+Installed repositories receive passive, inspectable Markdown under `.ai-first` plus a root `AGENTS.md` handoff. The installed envelope does not require a daemon, hosted service, hidden database, global CLI, repeated runner command, or target-repository `node_modules`.
+
+AI-first supports tracker migration when the owner asks, but it does not mirror task state by default. After migration, exactly one task source of truth should remain active.
 
 ---
 
