@@ -38,7 +38,7 @@ The project no longer maintains a GitHub exporter helper or source tests for it.
 
 ## References
 
-- `github-memory-export`
+- `tracker-task-source-migration`
 - `Migration Record`
 
 ---

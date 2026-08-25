@@ -4,6 +4,10 @@ Recent project history. Newest entries first.
 
 Keep this file focused on recent hot-read history. When it grows past roughly the newest 25 dated entries or becomes too heavy for fresh-chat recovery, move the oldest complete dated sections into `CHANGELOG_ARCHIVE.md`. Preserve newest-first order in both files.
 
+## 2026-08-25
+
+- Replaced the current GitHub memory export specification with tracker-neutral task-source migration guidance covering local AI-first task files, GitHub Issues, Linear, Jira, Yandex Tracker, owner-triggered migration, source-of-truth switching, and no AI-first-branded tracker metadata.
+
 ## 2026-08-24
 
 - Replaced the GitHub exporter-helper direction with an agent-playbook model: removed the source helper and tests, removed the npm script/build entry, superseded ADR-0003/ADR-0004 with ADR-0005, and tightened source/envelope instructions so every GitHub export requires a fresh briefing or explicit policy reuse plus separate apply confirmation.

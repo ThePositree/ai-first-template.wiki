@@ -38,7 +38,7 @@ Ongoing sync becomes a separate explicit mode instead of a side effect of export
 
 ## References
 
-- `github-memory-export`
+- `tracker-task-source-migration`
 - GitHub docs: Projects support views, fields, charts, templates, status updates, and automation.
 - GitHub docs: Wiki is for long-form repository documentation.
 - GitHub docs: Discussions use categories and formats for organized conversations.

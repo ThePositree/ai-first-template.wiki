@@ -1,6 +1,6 @@
 # Specifications
 
-- [github-memory-export](https://github.com/ThePositree/ai-first-template/wiki/github-memory-export)
+- [tracker-task-source-migration](https://github.com/ThePositree/ai-first-template/wiki/tracker-task-source-migration)
 - [progressive-memory-graph](https://github.com/ThePositree/ai-first-template/wiki/progressive-memory-graph)
 
 ---

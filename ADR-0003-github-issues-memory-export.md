@@ -32,7 +32,7 @@ The first version may create more issues than a richer GitHub Projects or Discus
 
 ## References
 
-- `github-memory-export`
+- `tracker-task-source-migration`
 - `Ideas`
 
 ---
